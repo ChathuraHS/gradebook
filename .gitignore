@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider user-specific files
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docobj
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet packages (restored automatically — no need to commit)
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# .NET local tools manifest restore
+.config/dotnet-tools.json.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
